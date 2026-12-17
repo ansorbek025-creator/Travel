@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sayohat agentligi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="out">
+
+  <aside class="side" id="side">
+    <a href="#home" class="brand" data-go="home"></a>
+
+    <nav class="nav">
+      <small>Asosiy</small>
+      <a href="#home" data-go="home" data-icon="home">Bosh sahifa</a>
+      <a href="#bookings" data-go="bookings" data-icon="ticket">Bronlarim <span class="count" id="bookCount"></span></a>
+      <a href="#favorites" data-go="favorites" data-icon="heart">Saqlanganlar <span class="count" id="favCount"></span></a>
+      <a href="#payments" data-go="payments" data-icon="wallet">To'lovlar</a>
+
+      <small>Yordam</small>
+      <a href="#help" data-go="help" data-icon="help">Yordam markazi</a>
+      <a href="#rewards" data-go="rewards" data-icon="gift">Bonuslar</a>
+      <a href="#settings" data-go="settings" data-icon="sliders">Sozlamalar</a>
+
+      <small id="navAdminTitle" hidden>Boshqaruv</small>
+      <a href="#admin" data-go="admin" data-icon="panel" id="navAdmin" hidden>Boshqaruv paneli</a>
+      <a href="#super" data-go="super" data-icon="crown" id="navSuper" hidden>Super admin</a>
+      <a href="index.html" data-icon="crown" id="navHome" hidden>← Asosiy saytim</a>
+    </nav>
+
+    <div class="side-note" hidden>
+      <span class="hand" id="sideNoteText"></span>
+      <button data-action="offers">Ko'rish →</button>
+    </div>
+
+    <button class="logout" data-action="logout" data-icon="logout">Chiqish</button>
+  </aside>
+  <div class="shade" id="shade"></div>
+
+  <main class="main">
+    <header class="top">
+      <button class="round burger" data-action="menu" data-icon="menu" aria-label="Menyu"></button>
+      <div class="hello"><span id="greet">Salom</span>, <b id="helloName"></b></div>
+
+      <form class="top-search" id="topSearch">
+        <span data-icon="search"></span>
+        <input name="q" placeholder="Shahar yoki davlat..." autocomplete="off" />
+      </form>
+
+      <div class="top-btns">
+        <button class="cur" data-action="currency" id="curBtn" title="Valyutani almashtirish">USD</button>
+
+        <div class="drop" data-k="bell">
+          <button class="round" data-action="drop" data-icon="bell" aria-label="Bildirishnomalar"><i class="dot" id="bellDot"></i></button>
+          <div class="drop-menu"></div>
+        </div>
+        <div class="drop" data-k="mail">
+          <button class="round hide-sm" data-action="drop" data-icon="mail" aria-label="Xabarlar"><i class="dot" id="mailDot"></i></button>
+          <div class="drop-menu"></div>
+        </div>
+        <div class="drop" data-k="me">
+          <button class="avatar" data-action="drop" id="avatar" aria-label="Profil"></button>
+          <div class="drop-menu"></div>
+        </div>
+      </div>
+    </header>
+
+    <div id="view"></div>
+  </main>
+
+  <div class="modal" id="modal"><div class="modal-box" id="modalBox"></div></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+  <script src="admin.js"></script>
+  <script>start();</script>
+</body>
+</html>
