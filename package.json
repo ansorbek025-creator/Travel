@@ -2,9 +2,8 @@
   "name": "safargo",
   "version": "1.0.0",
   "private": true,
-  "description": "SafarGo — travel agency sayti",
+  "description": "SafarGo — travel agency sayti (oddiy HTML/CSS/JS)",
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js"
+    "dev": "node tools/dev-server.js"
   }
 }
