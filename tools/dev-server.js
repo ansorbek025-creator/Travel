@@ -1,11 +1,11 @@
-// Oddiy lokal server: `npm run dev` → http://localhost:5173 (faqat kompyuterda; Vercel buni ishlatmaydi)
+// Oddiy lokal server: `npm run dev` → http://localhost:5500 (faqat kompyuterda; Vercel buni ishlatmaydi)
 // Hech qanday qo'shimcha paket kerak emas.
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
-let port = Number(process.env.PORT) || 5173;
+let port = Number(process.env.PORT) || 5500;
 
 const TYPES = {
   ".html": "text/html; charset=utf-8",
